@@ -54,9 +54,15 @@ img{
     align-items: center;
     border-radius: .3rem;   
 }
+.choose a{
+    color: white;
+}
 
 .choose:hover{
     background-color:hsl(75, 94%, 57%);
+}
+
+.choose:hover a{
     color: hsl(0, 0%, 20%);
 }
 
